@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+        .parent {
+            border: 5px solid rgb(2, 1, 2);
+            height: 500px;
+            background-color: beige;
+            display: flex;
+            gap: 20px;
+            justify-content: flex-start;
+            align-items: center;
+        }
+        .child {
+            border: 2px solid rgb(82, 39, 238);
+            width: 100px;
+            height: 100px;
+            background-color: rgba(243, 137, 199, 0.596);
+        }
+    </style>
+    <div class="parent">
+        <div class="child">slamb1</div>
+        <div class="child">slamb2</div>
+    </div>
+    <br>
+    <style>
+        .parent2 {
+            border: 5px solid rgb(2, 1, 2);
+            height: 500px;
+            background-color: beige;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            align-items: flex-end;
+        }
+    </style>
+    <div class="parent2">
+        <div class="child">slamb1</div>
+        <div class="child">slamb2</div>
+        <div class="child">slamb3</div>
+    </div>
+    <br>
+    <style>
+        .parent3{
+            border: 5px solid rgb(2, 1, 2);
+            height: 500px;
+            background-color: beige;
+            display: flex;
+            gap: 20px;
+            flex-direction: column;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+<div class="parent3">
+    <div class="child">slamb1</div>
+    <div class="child">slamb2</div>
+</div>
+</body>
+</html>
